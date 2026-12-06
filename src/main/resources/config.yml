@@ -1,0 +1,61 @@
+# Название валюты в сообщениях
+currency-name: "рилликов"
+
+# Шанс = (цена вложенного / цена цели) * (1 - house-edge), затем зажимается в [min-chance; max-chance]
+house-edge: 0.05
+min-chance: 0.01
+max-chance: 0.95
+
+# Длительность анимации в тиках (результат определяется сразу, анимация только для вида)
+spin-ticks: 40
+
+# Максимум штук цели за одну попытку
+max-target-count: 64
+
+# Лимит попыток: attempt-limit попыток за attempt-window-seconds секунд
+attempt-limit: 10
+attempt-window-seconds: 60
+
+# Общий множитель всех цен (1.0 = цены из prices.yml как есть, то есть 1:1)
+global-value-multiplier: 1.0
+
+# Разрешать предметы с зачарованиями, названием, лором, износом и т.п.
+# Цены ставятся на материал, поэтому по умолчанию выключено, чтобы не было дюпа стоимости.
+allow-meta-items: false
+
+# Индивидуальные множители цены: МАТЕРИАЛ или id зарегистрированного предмета: множитель
+multipliers: {}
+
+# Предметы, которые нельзя ни вкладывать, ни получать
+blacklist:
+  - BEDROCK
+  - BARRIER
+  - COMMAND_BLOCK
+  - CHAIN_COMMAND_BLOCK
+  - REPEATING_COMMAND_BLOCK
+  - STRUCTURE_BLOCK
+  - JIGSAW
+  - DEBUG_STICK
+  - SPAWNER
+  - REINFORCED_DEEPSLATE
+  - END_PORTAL_FRAME
+
+messages:
+  prefix: "&8[&bUpgrader&8] &r"
+  no-permission: "&cНет прав."
+  players-only: "&cТолько для игроков."
+  nothing-in-hand: "&eВозьми в основную руку предмет, у которого есть цена."
+  no-target: "&eСначала выбери цель."
+  hand-changed: "&eПредмет в руке изменился, список обновлён."
+  cooldown: "&cСлишком много попыток. Подожди {seconds} сек."
+  win: "&aУспех! &7Шанс был &e{chance}%&7. Получено: &f{item} x{count}"
+  lose: "&cНе повезло. &7Шанс был &e{chance}%&7. Предмет потерян."
+  price-set: "&aЦена {item} = {price} {currency}."
+  price-removed: "&aЦена {item} удалена."
+  price-show: "&7{item}: &e{price} {currency} &7за 1 шт., стак: &e{stack}"
+  price-none: "&cУ {item} нет цены."
+  unknown-item: "&cНеизвестный предмет: {item}"
+  reloaded: "&aКонфиг и цены перезагружены."
+  registered: "&aПредмет зарегистрирован как &f{id}&a, цена {price} {currency}."
+  unregistered: "&aПредмет {id} удалён из апгрейдера."
+  register-no-price: "&cУкажи цену: /upgrader register <цена> (для этого предмета нет цены в named-prices)."

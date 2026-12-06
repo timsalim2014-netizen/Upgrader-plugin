@@ -1,0 +1,16 @@
+name: Upgrader
+version: 1.0.0
+main: net.execheinz.upgrader.plugin.UpgraderPlugin
+api-version: '1.21'
+author: EXEcheINZ
+description: Апгрейдер предметов с экономикой по ценам в рилликах
+commands:
+  upgrader:
+    description: Открыть апгрейдер
+    usage: /upgrader [reload|price|setprice|removeprice|register|unregister|items]
+    aliases: [upg]
+permissions:
+  upgrader.use:
+    default: true
+  upgrader.admin:
+    default: op
